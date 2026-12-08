@@ -1,0 +1,48 @@
+========================================================================
+SYNDICATE AUDIT REPORT :: leaky_example.py
+========================================================================
+    audit v1.3.3 | commit 186a4af | strategy sha256 dd9387fbb6752cb7
+    data sha256 5b27fa1a4863056d | holdout sha256 4bc97ab62da6cda3
+    causality seed 955287664 | random cuts 60 (reproduce with --seed 955287664)
+    strategy process: host process
+[1] DATA QUALITY     : DQS=99.94/100 (READY) | rows=331200 | symbols=20 | gaps=0 | funding_irreg=0
+[2] CAUSALITY CHECK  : [FAIL] Look-ahead leak detected at 2025-08-01 07:00:00+00:00: max|w_trunc - w_full| = 3.638e+00 > 1.0e-09 (seed=955287664)
+[3] RANK IC (1h fwd) : mean=-0.02290 | IC_IR=-0.082 | t=-10.48 (p=0.0000)
+[4] RUNTIME          : 55.4 ms (5,976,235 rows/sec)
+------------------------------------------------------------------------
+[5] TRANSACTION COST DECAY MATRIX (1-bar lag + funding included):
+    Fee (bps)      Sharpe     95% CI (block bootstrap)  DSR(N=10)   Ann.Ret     MaxDD  Turnover
+       0.0 bps      -0.02  [-1.35, +1.24] (includes 0)      0.059    -1.44%   -76.56%    1.3659
+       3.0 bps      -5.51               [-6.93, -4.07]      0.000  -360.40%  -688.70%    1.3659
+       5.0 bps      -9.16              [-10.72, -7.59]      0.000  -599.70% -1137.21%    1.3659
+      10.0 bps     -18.28             [-20.30, -16.31]      0.000 -1197.96% -2266.13%    1.3659
+    tiered ~7.7    -14.16             [-16.00, -12.37]      0.000  -927.07% -1754.96%    1.3659
+    tiered = BTC/ETH 5 bps, 6 least liquid by trailing 30d volume 10 bps, others 7 bps
+------------------------------------------------------------------------
+[6] PURGED SPLIT (70% In-Sample / 24h Embargo / 30% Out-of-Sample @ 5.0 bps):
+    In-Sample     : Sharpe=-8.34 [-10.11, -6.48] | DSR=0.000 | Ann.Ret=-575.34% | MaxDD=-763.03%
+    Out-of-Sample : Sharpe=-11.74 [-14.37, -8.96] | DSR=0.000 | Ann.Ret=-660.86% | MaxDD=-374.81%
+    Holdout       : [FAIL] Holdout look-ahead: one-shot weights differ from bar-by-bar weights (max diff=1.309e-01)
+------------------------------------------------------------------------
+[7] LAG SENSITIVITY TEST (+1 extra bar execution lag @ 5.0 bps):
+    1-bar lag SR  : -9.16 | 2-bar lag SR: -10.42 | Retention: 0.0% [FAIL - lookahead leak]
+[8] NULL PIPELINE CHECK (200 daily-block permutations of returns):
+    Null SR mean  : -0.02 (sd 0.75, hurdle |mean| < 0.75) [PASS]
+    Gross SR vs null: p=0.3980 (in-sample, informational only)
+[9] FRICTION DRAG BREAKDOWN (@ 5.0 bps taker fee):
+    Gross PnL     : -2.79%
+    Fee Cost      : +1130.96%
+    Funding Drag  : -0.06%
+    Net PnL       : -1133.69%
+[10] WICK & MARK INTEGRITY (liquidation wick / bad mark hurdle <= 20.0%):
+    Wick PnL Share: 0.9% (3666 anomaly bars) [PASS - structural flow]
+------------------------------------------------------------------------
+[11] EXECUTION REALISM & MODEL BOUNDARIES:
+    Fills         : signal on the close of bar t, filled at that close; lag-2 test = one hour of real delay
+    Costs         : flat taker fee grid + tiered row, snapshot funding on the position held across settlement
+    Scope Caveat  : Excludes orderbook queueing, depth-scaled impact (Almgren-Chriss), & adverse selection
+[12] CORRELATION    : hourly net returns vs baseline_flow.py @ 5 bps = -0.04
+[13] REVIEW FLAGS   : negative shift or centered window (lines 20) (manual review, not part of the verdict)
+========================================================================
+FINAL VERDICT: [REJECT] FAILED AUDIT
+========================================================================

@@ -1,0 +1,4 @@
+data/forward/panel/panel_1h.parquet
+QualityReport(dqs=99.94, total_rows=331200, n_symbols=20, null_rate=0.0, duplicate_keys=0, ohlc_violations=0, non_positive_prices=0, timestamp_gaps=0, extreme_outliers=67, status='READY', funding_irregularities=0)
+data/forward/period/panel_1h.parquet
+QualityReport(dqs=99.88, total_rows=7200, n_symbols=20, null_rate=0.0, duplicate_keys=0, ohlc_violations=0, non_positive_prices=0, timestamp_gaps=0, extreme_outliers=3, status='READY', funding_irregularities=0)

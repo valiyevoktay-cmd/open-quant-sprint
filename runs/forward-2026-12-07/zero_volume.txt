@@ -1,0 +1,10 @@
+﻿D:\oqs-forward\data\forward\panel\panel_1h.parquet
+  sha256 5b27fa1a4863056d8282db88a7a0e550ae751299814b47767683e3899bce075a
+  rows 331200, timestamps 16560, 2025-01-01 00:00:00+00:00 to 2026-11-21 23:00:00+00:00
+  bars with zero volume: 0
+  hours with zero or missing quote volume for both BTCUSDT and ETHUSDT: 0
+D:\oqs-forward\data\forward\period\panel_1h.parquet
+  sha256 4bc97ab62da6cda33de6b3d0d996527c47c9404e4bfcbe26a19b2da38c0652b3
+  rows 7200, timestamps 360, 2026-11-22 00:00:00+00:00 to 2026-12-06 23:00:00+00:00
+  bars with zero volume: 0
+  hours with zero or missing quote volume for both BTCUSDT and ETHUSDT: 0
