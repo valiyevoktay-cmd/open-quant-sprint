@@ -1,0 +1,2 @@
+9c9f58388c203cf533bbb1892333ade5671f3529d05537590377dcc538abb5d0  .\data\dryrun\panel\panel_1h.parquet
+12ff826b85ff7fad4dcd5e03ca947074927b7c8b371115d131a6641548fa2fb9  .\data\dryrun\period\panel_1h.parquet

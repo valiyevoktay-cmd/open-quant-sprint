@@ -1,0 +1,2 @@
+# written 2026-12-07 11:54 UTC, after the forward run, before any gap-test audit
+6809cc982469cf6b3bf402271ae49b21fcc7fec1def528b990b28d2a58610d5f *run_gaptest.ps1

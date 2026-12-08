@@ -1,0 +1,38 @@
+2026-12-05 01:31:05Z  DRY RUN on the training panel. Not an official run.
+2026-12-05 01:31:05Z  HEAD 186a4afc20ae06059aa9180238b9ad1d94d818a4
+2026-12-05 01:31:08Z  python and package versions written
+2026-12-05 01:31:10Z  dry-run files cut from data/train_1h.parquet, exit 0
+2026-12-05 01:31:12Z  continuation check exit 0
+2026-12-05 01:31:16Z  bars exit 0, expected-bars exit 0, quality exit 0
+2026-12-05 01:31:16Z  data hashes written
+2026-12-05 01:31:16Z  data accepted
+2026-12-05 01:33:15Z  network off, starting
+2026-12-05 01:33:16Z  freeze check exit 0
+2026-12-05 01:33:16Z  strategy files were read before the holdout run; the freeze check shows they are unchanged
+2026-12-05 01:33:16Z  start angelo_closeloc
+2026-12-05 02:04:26Z  done  angelo_closeloc  exit 1  31.2 min
+2026-12-05 02:04:26Z  start arhaan_contrarian
+2026-12-05 02:08:28Z  done  arhaan_contrarian  exit 1  4.0 min
+2026-12-05 02:08:28Z  start arnav_carry
+2026-12-05 02:15:27Z  done  arnav_carry  exit 1  7.0 min
+2026-12-05 02:15:27Z  start baseline_flow
+2026-12-05 02:20:54Z  done  baseline_flow  exit 1  5.5 min
+2026-12-05 02:20:54Z  start hongyu_zhu_strategy
+2026-12-05 02:24:13Z  done  hongyu_zhu_strategy  exit 0  3.3 min
+2026-12-05 02:24:13Z  start janice_gradual_catchup
+2026-12-05 02:31:15Z  done  janice_gradual_catchup  exit 1  7.0 min
+2026-12-05 02:31:15Z  start janice_leadlag
+2026-12-05 02:37:08Z  done  janice_leadlag  exit 1  5.9 min
+2026-12-05 02:37:08Z  start janice_slow_momentum
+2026-12-05 02:41:55Z  done  janice_slow_momentum  exit 1  4.8 min
+2026-12-05 02:41:55Z  start leaky_example
+2026-12-05 02:44:10Z  done  leaky_example  exit 1  2.2 min
+2026-12-05 02:44:10Z  start tanmay_flow
+2026-12-05 02:47:56Z  done  tanmay_flow  exit 1  3.8 min
+2026-12-05 02:47:56Z  start template
+2026-12-05 02:51:17Z  done  template  exit 1  3.3 min
+2026-12-05 02:51:18Z  tables exit 0
+2026-12-05 02:51:19Z  freeze check after the run exit 0
+2026-12-05 02:51:19Z  data hashes after the run match: True
+2026-12-05 02:51:20Z  log.jsonl strict JSON check exit 0
+2026-12-05 02:51:20Z  ALL DONE. Wi-Fi can go back on.

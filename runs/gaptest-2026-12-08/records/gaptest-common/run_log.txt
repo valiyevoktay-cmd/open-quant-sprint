@@ -1,0 +1,100 @@
+2026-12-08 01:30:03Z  gap test, scenarios S0, R1, R2, R3, R4
+2026-12-08 01:30:04Z  official forward run ended with ALL DONE, no other audit running
+2026-12-08 01:30:04Z  HEAD 186a4afc20ae06059aa9180238b9ad1d94d818a4
+2026-12-08 01:30:04Z  every gap file matches its recorded hash
+2026-12-08 01:30:04Z  baseline seeds read for all 11 strategies
+2026-12-08 01:30:09Z  freeze check exit 0
+2026-12-08 01:30:09Z  scenario S0
+2026-12-08 01:30:13Z  S0 continuation check exit 1
+2026-12-08 01:30:13Z  S0 start template
+2026-12-08 01:30:18Z  S0 done  template  exit 2  0.1 min
+2026-12-08 01:30:18Z  S0 has no log.jsonl
+2026-12-08 01:30:18Z  scenario R1
+2026-12-08 01:30:20Z  R1 continuation check exit 0
+2026-12-08 01:30:20Z  R1 start angelo_closeloc
+2026-12-08 10:54:00Z  R1 done  angelo_closeloc  exit 1  563.7 min
+2026-12-08 10:54:00Z  R1 start arhaan_contrarian
+2026-12-08 10:58:03Z  R1 done  arhaan_contrarian  exit 1  4.1 min
+2026-12-08 10:58:03Z  R1 start arnav_carry
+2026-12-08 11:05:17Z  R1 done  arnav_carry  exit 1  7.2 min
+2026-12-08 11:05:17Z  R1 start baseline_flow
+2026-12-08 11:10:35Z  R1 done  baseline_flow  exit 1  5.3 min
+2026-12-08 11:10:35Z  R1 start hongyu_zhu_strategy
+2026-12-08 11:14:30Z  R1 done  hongyu_zhu_strategy  exit 0  3.9 min
+2026-12-08 11:14:30Z  R1 start janice_gradual_catchup
+2026-12-08 12:16:18Z  R1 done  janice_gradual_catchup  exit 1  61.8 min
+2026-12-08 12:16:18Z  R1 start janice_leadlag
+2026-12-08 12:54:06Z  R1 done  janice_leadlag  exit 1  37.8 min
+2026-12-08 12:54:06Z  R1 start janice_slow_momentum
+2026-12-08 13:00:10Z  R1 done  janice_slow_momentum  exit 1  6.1 min
+2026-12-08 13:00:10Z  R1 start leaky_example
+2026-12-08 13:02:58Z  R1 done  leaky_example  exit 1  2.8 min
+2026-12-08 13:02:58Z  R1 start tanmay_flow
+2026-12-08 13:08:11Z  R1 done  tanmay_flow  exit 1  5.2 min
+2026-12-08 13:08:11Z  R1 start template
+2026-12-08 13:11:45Z  R1 done  template  exit 1  3.6 min
+2026-12-08 13:11:46Z  R1 log.jsonl strict JSON check exit 0
+2026-12-08 13:11:46Z  scenario R2
+2026-12-08 13:11:48Z  R2 continuation check exit 0
+2026-12-08 13:11:48Z  R2 start angelo_closeloc
+2026-12-08 13:43:26Z  R2 done  angelo_closeloc  exit 1  31.6 min
+2026-12-08 13:43:26Z  R2 start arhaan_contrarian
+2026-12-08 13:47:23Z  R2 done  arhaan_contrarian  exit 1  4.0 min
+2026-12-08 13:47:23Z  R2 start arnav_carry
+2026-12-08 13:54:10Z  R2 done  arnav_carry  exit 1  6.8 min
+2026-12-08 13:54:10Z  R2 start baseline_flow
+2026-12-08 13:59:39Z  R2 done  baseline_flow  exit 1  5.5 min
+2026-12-08 13:59:39Z  R2 start hongyu_zhu_strategy
+2026-12-08 14:02:51Z  R2 done  hongyu_zhu_strategy  exit 0  3.2 min
+2026-12-08 14:02:51Z  R2 start janice_gradual_catchup
+2026-12-08 14:10:06Z  R2 done  janice_gradual_catchup  exit 1  7.2 min
+2026-12-08 14:10:06Z  R2 start janice_leadlag
+2026-12-08 14:16:07Z  R2 done  janice_leadlag  exit 1  6.0 min
+2026-12-08 14:16:07Z  R2 start janice_slow_momentum
+2026-12-08 14:21:34Z  R2 done  janice_slow_momentum  exit 1  5.5 min
+2026-12-08 14:21:34Z  R2 start leaky_example
+2026-12-08 14:23:59Z  R2 done  leaky_example  exit 1  2.4 min
+2026-12-08 14:23:59Z  R2 start tanmay_flow
+2026-12-08 14:29:11Z  R2 done  tanmay_flow  exit 1  5.2 min
+2026-12-08 14:29:11Z  R2 start template
+2026-12-08 14:33:22Z  R2 done  template  exit 1  4.2 min
+2026-12-08 14:33:23Z  R2 log.jsonl strict JSON check exit 0
+2026-12-08 14:33:23Z  scenario R3
+2026-12-08 14:33:25Z  R3 continuation check exit 0
+2026-12-08 14:33:25Z  R3 start angelo_closeloc
+2026-12-08 15:06:02Z  R3 done  angelo_closeloc  exit 1  32.6 min
+2026-12-08 15:06:02Z  R3 start arhaan_contrarian
+2026-12-08 15:10:02Z  R3 done  arhaan_contrarian  exit 1  4.0 min
+2026-12-08 15:10:02Z  R3 start arnav_carry
+2026-12-08 15:16:54Z  R3 done  arnav_carry  exit 1  6.9 min
+2026-12-08 15:16:54Z  R3 start baseline_flow
+2026-12-08 15:22:17Z  R3 done  baseline_flow  exit 1  5.4 min
+2026-12-08 15:22:17Z  R3 start hongyu_zhu_strategy
+2026-12-08 15:25:32Z  R3 done  hongyu_zhu_strategy  exit 0  3.3 min
+2026-12-08 15:25:32Z  R3 start janice_gradual_catchup
+2026-12-08 15:33:31Z  R3 done  janice_gradual_catchup  exit 1  8.0 min
+2026-12-08 15:33:31Z  R3 start janice_leadlag
+2026-12-08 15:40:20Z  R3 done  janice_leadlag  exit 1  6.8 min
+2026-12-08 15:40:20Z  R3 start janice_slow_momentum
+2026-12-08 15:46:32Z  R3 done  janice_slow_momentum  exit 1  6.2 min
+2026-12-08 15:46:32Z  R3 start leaky_example
+2026-12-08 15:48:58Z  R3 done  leaky_example  exit 1  2.4 min
+2026-12-08 15:48:58Z  R3 start tanmay_flow
+2026-12-08 15:53:58Z  R3 done  tanmay_flow  exit 1  5.0 min
+2026-12-08 15:53:58Z  R3 start template
+2026-12-08 15:58:09Z  R3 done  template  exit 1  4.2 min
+2026-12-08 15:58:10Z  R3 log.jsonl strict JSON check exit 0
+2026-12-08 15:58:10Z  scenario R4
+2026-12-08 15:58:12Z  R4 continuation check exit 0
+2026-12-08 15:58:12Z  R4 start janice_gradual_catchup
+2026-12-08 15:58:16Z  R4 done  janice_gradual_catchup  exit 1  0.1 min
+2026-12-08 15:58:16Z  R4 start janice_leadlag
+2026-12-08 15:58:20Z  R4 done  janice_leadlag  exit 1  0.1 min
+2026-12-08 15:58:20Z  R4 start janice_slow_momentum
+2026-12-08 15:58:25Z  R4 done  janice_slow_momentum  exit 1  0.1 min
+2026-12-08 15:58:25Z  R4 start template
+2026-12-08 16:02:54Z  R4 done  template  exit 1  4.5 min
+2026-12-08 16:02:55Z  R4 log.jsonl strict JSON check exit 0
+2026-12-08 16:02:56Z  freeze check after the test exit 0
+2026-12-08 16:02:56Z  gap files unchanged after the test: True 
+2026-12-08 16:02:56Z  ALL DONE

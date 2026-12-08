@@ -1,0 +1,6 @@
+# written 2026-12-08 16:35 UTC, after the gap test, before any follow-up file or run
+bedd04aaabb4caee07999f6cc94d06942d55d7a140c896dde4e0fbeb03470167 *addendum-2026-12-08.md
+12a930be0e8d45f4be8f32d3b81ed4e11f4054dcc09542b8cfc82844d35f49e9 *make_followup_gaps_2026-12-08.py
+f843a67b655a1e9407a5c2661c5d30cb22db6f264cc301dc977a05e3e4f443f1 *design.md
+d29a6954566a66ae00d8211c9c6deced2d71e34c59a153cd383e7fb16ecfbb18 *make_gaps.py
+99b4c308c3b548afdfd01bda6596dbc18ea286afb7182e2b39398ac7dbe95e45 *run_followup_2026-12-08.ps1

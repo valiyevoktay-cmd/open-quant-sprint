@@ -1,0 +1,4 @@
+prev: data/gaptest/R1b/panel/panel_1h.parquet (sha256 9c9f58388c203cf5)
+new: data/gaptest/R1b/period/panel_1h.parquet (sha256 a9ff33c84ac035f6)
+warning: SOLUSDT: no bar from 2026-09-03 08:00 to 2026-09-03 10:00 UTC (3 missing)
+warning: 3 bars in new have zero volume, as when the builder fills a short gap: SOLUSDT at 2026-09-03 05:00, 2026-09-03 06:00, 2026-09-03 07:00

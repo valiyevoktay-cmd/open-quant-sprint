@@ -1,0 +1,5 @@
+prev: data/gaptest/R1/panel/panel_1h.parquet (sha256 9c9f58388c203cf5)
+new: data/gaptest/R1/period/panel_1h.parquet (sha256 50a9ccc35325adf2)
+warning: ETHUSDT: no bar from 2026-08-28 15:00 to 2026-08-28 16:00 UTC (2 missing)
+warning: SOLUSDT: no bar from 2026-09-03 08:00 to 2026-09-03 10:00 UTC (3 missing)
+warning: 10 bars in new have zero volume, as when the builder fills a short gap: BNBUSDT at 2026-09-12 13:00, 2026-09-12 14:00; BTCUSDT at 2026-09-09 15:00, 2026-09-09 16:00; DOGEUSDT at 2026-09-01 10:00, 2026-09-01 11:00, 2026-09-01 12:00; SOLUSDT at 2026-09-03 05:00, 2026-09-03 06:00, 2026-09-03 07:00

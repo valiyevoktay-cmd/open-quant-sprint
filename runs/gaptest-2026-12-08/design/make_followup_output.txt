@@ -1,0 +1,16 @@
+cleaner leaves the unmodified period file unchanged; panel rows 290220
+R1a period: timestamps 360, rows 7200, zero-volume rows 3, 2026-08-28 15:00 to 2026-09-12 14:00
+R1b period: timestamps 360, rows 7197, zero-volume rows 3, 2026-08-28 15:00 to 2026-09-12 14:00
+R1c period: timestamps 360, rows 7200, zero-volume rows 2, 2026-08-28 15:00 to 2026-09-12 14:00
+R1i period: timestamps 360, rows 7198, zero-volume rows 0, 2026-08-28 15:00 to 2026-09-12 14:00
+R1j period: timestamps 360, rows 7200, zero-volume rows 2, 2026-08-28 15:00 to 2026-09-12 14:00
+9c9f58388c203cf533bbb1892333ade5671f3529d05537590377dcc538abb5d0  data/gaptest/R1a/panel/panel_1h.parquet
+1f5357436818c226d9c50a97f9759700bb8876e8379149c2af864f718f8d4dfd  data/gaptest/R1a/period/panel_1h.parquet
+9c9f58388c203cf533bbb1892333ade5671f3529d05537590377dcc538abb5d0  data/gaptest/R1b/panel/panel_1h.parquet
+a9ff33c84ac035f6ad1b13a835fb4cec97ca6ca393abc11eb696cb7ac4f88805  data/gaptest/R1b/period/panel_1h.parquet
+9c9f58388c203cf533bbb1892333ade5671f3529d05537590377dcc538abb5d0  data/gaptest/R1c/panel/panel_1h.parquet
+4e340dfa11fe43733c618f74d66f626a0256acf040ca8daf012c7290f8a7eae7  data/gaptest/R1c/period/panel_1h.parquet
+9c9f58388c203cf533bbb1892333ade5671f3529d05537590377dcc538abb5d0  data/gaptest/R1i/panel/panel_1h.parquet
+3d130e0c98a1e73a811068336166392715a957acb113db09020bd0e8cc5c5b72  data/gaptest/R1i/period/panel_1h.parquet
+9c9f58388c203cf533bbb1892333ade5671f3529d05537590377dcc538abb5d0  data/gaptest/R1j/panel/panel_1h.parquet
+eac3795f2920f5a1c98945b3d1c075ada8c48790dd05002b238597b0900384fa  data/gaptest/R1j/period/panel_1h.parquet

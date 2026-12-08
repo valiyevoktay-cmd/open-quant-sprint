@@ -1,0 +1,3 @@
+prev: data/gaptest/R1a/panel/panel_1h.parquet (sha256 9c9f58388c203cf5)
+new: data/gaptest/R1a/period/panel_1h.parquet (sha256 1f5357436818c226)
+warning: 3 bars in new have zero volume, as when the builder fills a short gap: DOGEUSDT at 2026-09-01 10:00, 2026-09-01 11:00, 2026-09-01 12:00

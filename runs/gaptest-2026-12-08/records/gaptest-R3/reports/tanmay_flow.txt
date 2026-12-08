@@ -1,0 +1,48 @@
+========================================================================
+SYNDICATE AUDIT REPORT :: tanmay_flow.py
+========================================================================
+    audit v1.3.3 | commit 186a4af | strategy sha256 c77137928c3df495
+    data sha256 235f97e09828b137 | holdout sha256 12ff826b85ff7fad
+    causality seed 3575367493 | random cuts 60 (reproduce with --seed 3575367493)
+    strategy process: host process
+[1] DATA QUALITY     : DQS=99.93/100 (READY) | rows=290217 | symbols=20 | gaps=1 | funding_irreg=0
+[2] CAUSALITY CHECK  : [PASS] Causal invariance verified across 66 prefix cuts (max diff=0.00e+00, seed=3575367493)
+[3] RANK IC (1h fwd) : mean=-0.00599 | IC_IR=-0.024 | t=-2.94 (p=0.0033)
+[4] RUNTIME          : 279.9 ms (1,037,028 rows/sec)
+------------------------------------------------------------------------
+[5] TRANSACTION COST DECAY MATRIX (1-bar lag + funding included):
+    Fee (bps)      Sharpe     95% CI (block bootstrap)  DSR(N=10)   Ann.Ret     MaxDD  Turnover
+       0.0 bps      -0.17  [-1.74, +1.30] (includes 0)      0.049    -2.43%   -24.68%    0.2730
+       3.0 bps      -5.29               [-6.97, -3.75]      0.000   -74.19%  -129.84%    0.2730
+       5.0 bps      -8.69              [-10.43, -7.07]      0.000  -122.02%  -204.80%    0.2730
+      10.0 bps     -17.17             [-19.09, -15.27]      0.000  -241.62%  -400.38%    0.2730
+    tiered ~7.7    -13.55             [-15.39, -11.82]      0.000  -190.46%  -315.71%    0.2730
+    tiered = BTC/ETH 5 bps, 6 least liquid by trailing 30d volume 10 bps, others 7 bps
+------------------------------------------------------------------------
+[6] PURGED SPLIT (70% In-Sample / 24h Embargo / 30% Out-of-Sample @ 5.0 bps):
+    In-Sample     : Sharpe=-8.43 [-10.51, -6.41] | DSR=0.000 | Ann.Ret=-121.18% | MaxDD=-145.13%
+    Out-of-Sample : Sharpe=-9.24 [-12.36, -6.57] | DSR=0.000 | Ann.Ret=-121.94% | MaxDD=-60.62%
+    Holdout       : Sharpe=-3.19 [-12.03, +6.78] (includes 0) | Ann.Ret=-60.81% | MaxDD=-5.00% | bar-by-bar evaluation
+------------------------------------------------------------------------
+[7] LAG SENSITIVITY TEST (+1 extra bar execution lag @ 5.0 bps):
+    1-bar lag SR  : -8.69 | 2-bar lag SR: -9.07 | Retention: 0.0% [PASS]
+[8] NULL PIPELINE CHECK (200 daily-block permutations of returns):
+    Null SR mean  : +0.45 (sd 0.72, hurdle |mean| < 0.75) [PASS]
+    Gross SR vs null: p=0.7512 (in-sample, informational only)
+[9] FRICTION DRAG BREAKDOWN (@ 5.0 bps taker fee):
+    Gross PnL     : -0.37%
+    Fee Cost      : +198.11%
+    Funding Drag  : +3.66%
+    Net PnL       : -202.13%
+[10] WICK & MARK INTEGRITY (liquidation wick / bad mark hurdle <= 20.0%):
+    Wick PnL Share: 2.1% (3118 anomaly bars) [PASS - structural flow]
+------------------------------------------------------------------------
+[11] EXECUTION REALISM & MODEL BOUNDARIES:
+    Fills         : signal on the close of bar t, filled at that close; lag-2 test = one hour of real delay
+    Costs         : flat taker fee grid + tiered row, snapshot funding on the position held across settlement
+    Scope Caveat  : Excludes orderbook queueing, depth-scaled impact (Almgren-Chriss), & adverse selection
+[12] CORRELATION    : hourly net returns vs baseline_flow.py @ 5 bps = +0.55
+[13] REVIEW FLAGS   : none (manual review, not part of the verdict)
+========================================================================
+FINAL VERDICT: [REJECT] FAILED AUDIT
+========================================================================

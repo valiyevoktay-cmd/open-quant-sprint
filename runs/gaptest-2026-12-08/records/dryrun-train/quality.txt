@@ -1,0 +1,4 @@
+data/dryrun/panel/panel_1h.parquet
+QualityReport(dqs=99.93, total_rows=290220, n_symbols=20, null_rate=0.0, duplicate_keys=0, ohlc_violations=0, non_positive_prices=0, timestamp_gaps=0, extreme_outliers=65, status='READY', funding_irregularities=0)
+data/dryrun/period/panel_1h.parquet
+QualityReport(dqs=99.96, total_rows=7200, n_symbols=20, null_rate=0.0, duplicate_keys=0, ohlc_violations=0, non_positive_prices=0, timestamp_gaps=0, extreme_outliers=1, status='READY', funding_irregularities=0)

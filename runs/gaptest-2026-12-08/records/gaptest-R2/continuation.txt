@@ -1,0 +1,4 @@
+prev: data/gaptest/R2/panel/panel_1h.parquet (sha256 9c9f58388c203cf5)
+new: data/gaptest/R2/period/panel_1h.parquet (sha256 f741f3e09c92fb4d)
+warning: all 20 symbols: no bar from 2026-09-07 01:00 to 2026-09-07 03:00, from 2026-09-12 13:00 to 2026-09-12 14:00 UTC (5 missing)
+warning: 80 bars in new have zero volume, as when the builder fills a short gap: AAVEUSDT at 2026-08-31 12:00, 2026-09-06 22:00, 2026-09-06 23:00, 2026-09-07 00:00; ADAUSDT at 2026-08-31 12:00, 2026-09-06 22:00, 2026-09-06 23:00, 2026-09-07 00:00; APTUSDT at 2026-08-31 12:00, 2026-09-06 22:00, 2026-09-06 23:00, 2026-09-07 00:00; ARBUSDT at 2026-08-31 12:00, 2026-09-06 22:00, 2026-09-06 23:00, 2026-09-07 00:00; ATOMUSDT at 2026-08-31 12:00, 2026-09-06 22:00, 2026-09-06 23:00, 2026-09-07 00:00; +15 more symbols

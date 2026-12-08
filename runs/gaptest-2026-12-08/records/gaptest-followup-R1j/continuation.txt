@@ -1,0 +1,3 @@
+prev: data/gaptest/R1j/panel/panel_1h.parquet (sha256 9c9f58388c203cf5)
+new: data/gaptest/R1j/period/panel_1h.parquet (sha256 eac3795f2920f5a1)
+warning: 2 bars in new have zero volume, as when the builder fills a short gap: BNBUSDT at 2026-09-12 13:00, 2026-09-12 14:00
