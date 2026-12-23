@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "Open Quant Sprint: a backtest and look-ahead audit harness"
+authors:
+  - name: "Open Quant Sprint contributors"
+version: sprint-01-freeze
+license: MIT
+repository-code: "https://github.com/valiyevoktay-cmd/open-quant-sprint"

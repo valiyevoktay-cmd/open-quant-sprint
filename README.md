@@ -1,10 +1,49 @@
-# open-quant-sprint
+# Open Quant Sprint
 
-Backtest and look-ahead audit harness for cross-sectional strategies on 20 Binance USD-M perpetuals (1h bars). Used for Sprint 01 (Nov 9 - Dec 7, 2026).
+Open Quant Sprint is a public research program run by the Whale Quant Research Syndicate. Volunteers write strategies and studies, and every strategy goes through the same open audit.
+
+This repository holds the backtest and look-ahead audit harness for cross-sectional strategies on 20 Binance USD-M perpetuals (1h bars), with the merged work of Sprint 01 (Nov 9 - Dec 7, 2026).
+
+**Status.** Sprint 01 is finished. The code is frozen at the tag [`sprint-01-freeze`](https://github.com/valiyevoktay-cmd/open-quant-sprint/tree/sprint-01-freeze), both official runs are published, and a working paper is in preparation.
 
 Rules, timeline, verdict criteria: [`RULES.md`](RULES.md). Known gaps: [`LIMITATIONS.md`](LIMITATIONS.md). Changes: [`CHANGELOG.md`](CHANGELOG.md).
 
 The audit catches common look-ahead mistakes; it is not secure against deliberate cheating, and a PASS is a hygiene check, not evidence of an edge (see [Audit](#audit)).
+
+## Sprint 01 results
+
+The audit ran on eleven strategy files, eight from participants and three reference files. All eight participant strategies passed the causality check, and the audit rejected the deliberately leaky reference file in both runs.
+
+| Run | Period | PASS | REJECT | Records |
+| --- | --- | --- | --- | --- |
+| Nov 22, holdout | Sep 12 - Oct 18, 864 hours | 1 | 10 | [`tables.md`](runs/holdout-2026-11-22/tables.md), [reports](runs/holdout-2026-11-22/reports) |
+| Dec 7, forward | Nov 22 - Dec 6, 360 hours | 0 | 11 | [`tables.md`](runs/forward-2026-12-07/tables.md), [reports](runs/forward-2026-12-07/reports) |
+
+The one PASS of Nov 22, `hongyu_zhu_strategy`, failed the out-of-sample check on the longer panel of Dec 7. The Sharpe on the holdout and forward periods does not count towards the verdict. Both periods are short, so its intervals are wide.
+
+A separate [gap test](runs/gaptest-2026-12-08/README.md) of Dec 8 shows what the strategies do when hours are missing. It is not an official run.
+
+### Tracks
+
+| Track | Topic | Contributor | Merged PRs |
+| --- | --- | --- | --- |
+| [01](https://github.com/valiyevoktay-cmd/open-quant-sprint/issues/1) | Data and CI checks | [EBoiSha](https://github.com/EBoiSha) | [#11](https://github.com/valiyevoktay-cmd/open-quant-sprint/pull/11), [#12](https://github.com/valiyevoktay-cmd/open-quant-sprint/pull/12), [#32](https://github.com/valiyevoktay-cmd/open-quant-sprint/pull/32), [#33](https://github.com/valiyevoktay-cmd/open-quant-sprint/pull/33), [#34](https://github.com/valiyevoktay-cmd/open-quant-sprint/pull/34), [#35](https://github.com/valiyevoktay-cmd/open-quant-sprint/pull/35) |
+| [02](https://github.com/valiyevoktay-cmd/open-quant-sprint/issues/2) | Rolling statistics that stay correct | [CaetanoPauloGarelli](https://github.com/CaetanoPauloGarelli) | [#24](https://github.com/valiyevoktay-cmd/open-quant-sprint/pull/24), [#50](https://github.com/valiyevoktay-cmd/open-quant-sprint/pull/50) |
+| [03](https://github.com/valiyevoktay-cmd/open-quant-sprint/issues/3) | BTC/ETH order-flow shocks and altcoins | [janicejzyh](https://github.com/janicejzyh) | [#13](https://github.com/valiyevoktay-cmd/open-quant-sprint/pull/13), [#45](https://github.com/valiyevoktay-cmd/open-quant-sprint/pull/45) |
+| [04](https://github.com/valiyevoktay-cmd/open-quant-sprint/issues/4) | Funding-rate carry after fees | [arnavpopley](https://github.com/arnavpopley) | [#18](https://github.com/valiyevoktay-cmd/open-quant-sprint/pull/18), [#31](https://github.com/valiyevoktay-cmd/open-quant-sprint/pull/31) |
+| [05](https://github.com/valiyevoktay-cmd/open-quant-sprint/issues/5) | Average trade size and informed flow | [DhmalTPS](https://github.com/DhmalTPS) | [#30](https://github.com/valiyevoktay-cmd/open-quant-sprint/pull/30), [#44](https://github.com/valiyevoktay-cmd/open-quant-sprint/pull/44) |
+| [06](https://github.com/valiyevoktay-cmd/open-quant-sprint/issues/6) | Portfolio construction | no submission | - |
+| [07](https://github.com/valiyevoktay-cmd/open-quant-sprint/issues/7) | When in the hour the price moved | [casafeng](https://github.com/casafeng) | [#8](https://github.com/valiyevoktay-cmd/open-quant-sprint/pull/8), [#9](https://github.com/valiyevoktay-cmd/open-quant-sprint/pull/9) |
+| [08](https://github.com/valiyevoktay-cmd/open-quant-sprint/issues/14) | Number of trials behind a Sharpe | [cmn92](https://github.com/cmn92) | [#22](https://github.com/valiyevoktay-cmd/open-quant-sprint/pull/22), [#36](https://github.com/valiyevoktay-cmd/open-quant-sprint/pull/36) |
+| [09](https://github.com/valiyevoktay-cmd/open-quant-sprint/issues/15) | Pair cointegration out of sample | [JATINKOTHARY](https://github.com/JATINKOTHARY) | [#23](https://github.com/valiyevoktay-cmd/open-quant-sprint/pull/23), [#48](https://github.com/valiyevoktay-cmd/open-quant-sprint/pull/48) |
+| [09, replication](https://github.com/valiyevoktay-cmd/open-quant-sprint/issues/15) | Independent version of Part 1 | [darshsinghvi](https://github.com/darshsinghvi) | [#52](https://github.com/valiyevoktay-cmd/open-quant-sprint/pull/52) |
+| [10](https://github.com/valiyevoktay-cmd/open-quant-sprint/issues/16) | Factor structure and signal regimes | [vincentx20072](https://github.com/vincentx20072) | [#38](https://github.com/valiyevoktay-cmd/open-quant-sprint/pull/38), [#51](https://github.com/valiyevoktay-cmd/open-quant-sprint/pull/51) |
+| [11](https://github.com/valiyevoktay-cmd/open-quant-sprint/issues/17) | Momentum or reversal, one hour to one week | [Arhy-hub](https://github.com/Arhy-hub) | [#39](https://github.com/valiyevoktay-cmd/open-quant-sprint/pull/39), [#47](https://github.com/valiyevoktay-cmd/open-quant-sprint/pull/47) |
+| [12](https://github.com/valiyevoktay-cmd/open-quant-sprint/issues/19) | Clock effects in returns and activity | [Hongyu-Zhu-2005](https://github.com/Hongyu-Zhu-2005) | [#28](https://github.com/valiyevoktay-cmd/open-quant-sprint/pull/28), [#29](https://github.com/valiyevoktay-cmd/open-quant-sprint/pull/29) |
+| [13](https://github.com/valiyevoktay-cmd/open-quant-sprint/issues/20) | Abnormally high volume | [ch4oui](https://github.com/ch4oui) | [#25](https://github.com/valiyevoktay-cmd/open-quant-sprint/pull/25), [#40](https://github.com/valiyevoktay-cmd/open-quant-sprint/pull/40) |
+| [14](https://github.com/valiyevoktay-cmd/open-quant-sprint/issues/21) | Trade size, impact and flat fees | [mask123123](https://github.com/mask123123) | [#27](https://github.com/valiyevoktay-cmd/open-quant-sprint/pull/27), [#42](https://github.com/valiyevoktay-cmd/open-quant-sprint/pull/42) |
+
+Outside the tracks, Hongyu-Zhu-2005 also contributed the extra strategy in [#26](https://github.com/valiyevoktay-cmd/open-quant-sprint/pull/26).
 
 ## Why it is public
 
@@ -24,8 +63,8 @@ after costs on this panel; it does not prove an edge. A REJECT with a clear writ
 failed counts just as much, and usually makes for a better conversation.
 
 What you push is public right away: branches, forks and draft PRs alike (GitHub has no private forks
-of a public repository). If you want to keep an idea to yourself for a while, work locally and open
-the PR before the code freeze (Nov 21, 23:59 UTC).
+of a public repository). If you want to keep an idea to yourself for a while, work locally first. The
+code freeze of Sprint 01 was on Nov 21, 23:59 UTC.
 
 ## Quick start
 
@@ -61,6 +100,9 @@ The baseline is expected to fail: see [Reference strategies](#reference-strategi
 | `src/quality.py`, `src/schema.py` | Data quality score, column schema |
 | `strategies/` | Strategy files, one `compute_weights` each |
 | `tests/` | Pytest suite and reference fixtures |
+| `research/`, `research_plans/` | Track 03 notebooks, scripts, audits and plans |
+| `runs/` | Records of the official runs and of the gap test |
+| `benchmarks/freeze.txt` | SHA-256 of the frozen files, checked with `python -m src.freeze check` |
 
 ## Dataset
 
@@ -97,7 +139,7 @@ Workflow:
 git checkout -b feat/<name>
 python -m src.audit strategies/<name>.py
 git remote add fork https://github.com/<you>/open-quant-sprint   # once, after forking on GitHub
-git push fork feat/<name>       # open a PR from your fork; strategy PRs stay draft until Nov 9
+git push fork feat/<name>       # open a PR from your fork; in Sprint 01 strategy PRs were not merged before Nov 9
 ```
 
 No invitation or write access is needed: fork the repository on GitHub (the Fork button) and open
@@ -156,6 +198,10 @@ Verdicts on the full training panel at 5 bps.
 - Returns use the last price; exchange funding and margin use the mark price.
 - The 20 symbols were chosen in 2026 among contracts liquid today (survivorship).
 - Limits of the audit itself: [`LIMITATIONS.md`](LIMITATIONS.md).
+
+## Citation
+
+To cite the code, use [`CITATION.cff`](CITATION.cff), or the "Cite this repository" button on GitHub.
 
 ## License
 
